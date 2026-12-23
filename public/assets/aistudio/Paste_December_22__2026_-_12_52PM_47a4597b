@@ -1,0 +1,1336 @@
+# PROJECT — AAROGYA | Intelligent Rural Telemedicine Platform
+
+Act as a senior full-stack developer, UI/UX designer, software architect, and AI integration engineer. Build a complete, functional, responsive healthcare web application named **Aarogya** for a national-level healthcare hackathon.
+
+Build the actual working application with interconnected frontend, backend, database, authentication, and real-time functionality. Do not simply explain the implementation or generate a static landing page.
+
+## 1. PROJECT OBJECTIVE
+
+Create an inclusive rural telemedicine platform that connects patients, ASHA healthcare workers, and doctors.
+
+The platform must support:
+
+- Digitally literate patients who independently access healthcare.
+- Patients without smartphones, tablets, or digital literacy who access healthcare through ASHA workers.
+- Doctors who manage consultations, medical records, prescriptions, and follow-ups.
+- AI-assisted symptom analysis and doctor recommendations.
+- Telugu and English voice-based communication.
+- Online video consultations.
+- Automated consultation documentation.
+- Intelligent priority-based consultation requests.
+
+The entire platform must operate as one interconnected application with three role-based portals.
+
+## 2. DESIGN REFERENCE AND VISUAL DIRECTION
+
+Use the uploaded Framewell Framer website screenshot/PDF as the primary design reference.
+
+Recreate its visual quality, spacing, typography hierarchy, minimalism, and professional layout while adapting the content to healthcare.
+
+### Design system
+
+- Premium, minimal, modern healthcare website.
+- Framer and Awwwards-inspired visual quality.
+- Clean white background.
+- Large, bold editorial typography.
+- Black and soft grey headline combinations.
+- Generous whitespace.
+- Smooth transitions and subtle micro-interactions.
+- Rounded pill-shaped buttons.
+- Thin, elegant borders.
+- Subtle shadows.
+- High-quality original healthcare illustrations.
+- Professional, consistent line icons.
+- Fully responsive on desktop, tablet, and mobile.
+- Avoid excessive gradients, glassmorphism, unnecessary decorations, and generic dashboard templates.
+- Avoid cartoonish emojis as interface icons.
+
+### Color palette
+
+- Primary background: #FFFFFF
+- Primary text: #101114
+- Secondary text: #727780
+- Healthcare blue: #2457D6
+- Soft blue: #EAF1FF
+- Soft mint: #E3F5EF
+- Soft lavender: #F1EBFF
+- Success: #15803D
+- Warning: #D97706
+- Emergency: #DC2626
+- Borders: #E5E7EB
+
+### Typography
+
+Use Inter, Manrope, or a similar premium sans-serif typeface.
+
+Use Noto Sans Telugu for Telugu text.
+
+Maintain consistent font weights, spacing, alignment, and readable text sizes.
+
+## 3. RECOMMENDED TECHNOLOGY STACK
+
+Use a reliable full-stack architecture supported by Google AI Studio.
+
+### Frontend
+
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React Icons
+- React Router
+- React Hook Form
+- Zod validation
+
+### Backend
+
+- Node.js
+- Express.js or supported server-side functions
+- Firebase Authentication
+- Firebase Firestore
+- Firebase Storage
+- Secure server-side API endpoints
+
+### AI
+
+- Google Gemini API
+- Use a currently supported Gemini model.
+- Implement AI calls securely through backend endpoints.
+- Use structured JSON responses and schema validation.
+
+### Communication
+
+- WebRTC or a supported video consultation SDK.
+- Real-time signaling.
+- STUN and configurable TURN servers.
+- Browser speech recognition or a supported speech-to-text API.
+- Firebase real-time listeners.
+- Scheduled backend functions for follow-up reminders.
+
+Use environment variables for all secrets.
+
+Never expose private API keys, administrative credentials, or service-account secrets in frontend code.
+
+If any external service requires credentials, implement the complete integration, provide a clear configuration screen or setup instructions, and provide an explicitly labeled development fallback.
+
+## 4. LANDING PAGE
+
+### Navigation bar
+
+Left side:
+
+- Custom healthcare logo.
+- Brand name "Aarogya".
+- Clean blue medical symbol with a heartbeat-inspired design.
+
+Right side:
+
+- Patient
+- Health Worker
+- Doctor
+- English / తెలుగు language switcher
+
+Each role button must be fully functional and navigate to its respective authentication page.
+
+### Hero section
+
+Use a split-screen layout.
+
+Left side:
+
+Large heading:
+
+"Healthcare,
+closer to home."
+
+Display selected words in soft grey, following the uploaded reference's typography style.
+
+Supporting text:
+
+"Connect with doctors in Telugu or English, independently or with the support of your local ASHA worker."
+
+Primary button:
+
+"Consult a Doctor"
+
+Secondary button:
+
+"How It Works"
+
+Right side:
+
+An original, premium healthcare illustration featuring an Indian female doctor holding a tablet, with rural Indian houses, trees, fields, and a village landscape in the background.
+
+Use an elegant blue ink illustration style with fine detailing and white negative space.
+
+### Role selection section
+
+Display three beautiful interactive cards in one horizontal row on desktop.
+
+#### Patient Card
+
+- Soft blue background.
+- Patient illustration.
+- Title: Patient
+- Description: Book consultations and manage your health records.
+- Button: Enter Patient Portal
+
+#### Health Worker Card
+
+- Soft mint background.
+- Indian ASHA worker illustration.
+- Title: Health Worker
+- Description: Register patients and assist rural communities.
+- Button: Enter Health Worker Portal
+
+#### Doctor Card
+
+- Soft lavender background.
+- Professional doctor illustration.
+- Title: Doctor
+- Description: Manage consultations and provide medical care.
+- Button: Enter Doctor Portal
+
+Each card should have subtle hover animation and functional navigation.
+
+### Additional landing page sections
+
+- How It Works
+- Accessible Healthcare
+- Telugu and English Voice Support
+- Digital Medical Records
+- Online Consultations
+- Follow-up Reminders
+- Frequently Asked Questions
+- Professional footer
+
+Do not display fabricated statistics, patient testimonials, doctor counts, or medical claims.
+
+## 5. CRITICAL AUTHENTICATION REQUIREMENT
+
+This is extremely important.
+
+Every registration and login page must be completely visible and functional.
+
+Previously, registration screens appeared blank. Prevent this issue throughout the entire application.
+
+Create dedicated authentication routes:
+
+- /patient/register
+- /patient/login
+- /health-worker/register
+- /health-worker/login
+- /doctor/register
+- /doctor/login
+
+Do not depend exclusively on popups or hidden modal windows for registration.
+
+Every authentication page must include:
+
+- Visible Aarogya logo.
+- Back to Home button.
+- Role selection.
+- Clear registration heading.
+- Visible input fields.
+- Visible field labels.
+- Proper placeholder text.
+- Submit button.
+- Login/Register switching.
+- Loading indicators.
+- Inline validation errors.
+- OTP verification screen.
+- Resend OTP functionality.
+- Change mobile number functionality.
+- Responsive mobile layout.
+
+Use a two-column authentication layout on desktop.
+
+Left side:
+
+- Healthcare illustration.
+- Short welcoming message.
+
+Right side:
+
+- Fully visible authentication form inside a clean white card.
+
+On mobile, prioritize the form and hide unnecessary decorative imagery.
+
+Use dark input text, visible borders, readable placeholders, and white input backgrounds.
+
+Never allow white text on a white background.
+
+Never render an empty page while waiting for Firebase, authentication, or API initialization.
+
+If a service fails, show a meaningful error message with a retry option.
+
+Implement React error boundaries, safe initialization, route fallbacks, and loading states.
+
+## 6. PATIENT REGISTRATION AND LOGIN
+
+### New patient registration
+
+Required fields:
+
+- Full Name
+- Mobile Number with +91 country code
+- OTP Verification
+
+Optional field:
+
+- Email Address
+
+Do not require a password.
+
+### Registration workflow
+
+1. Enter full name.
+2. Enter a valid 10-digit Indian mobile number.
+3. Enter email if available.
+4. Click Send OTP.
+5. Display a six-digit OTP verification interface.
+6. Verify the OTP.
+7. Create the patient account in the database.
+8. Generate a unique internal patient ID.
+9. Redirect to the patient dashboard.
+
+### Existing patient login
+
+Fields:
+
+- Full Name
+- Mobile Number
+- OTP Verification
+
+After successful verification, open the existing patient dashboard.
+
+### Persistent login
+
+Keep the user signed in across browser refreshes, website reopening, and daily usage, subject to secure session expiration and revocation.
+
+Do not repeatedly request OTP when a valid authenticated session exists.
+
+Include a clearly visible Logout button.
+
+Prevent unauthorized access to other patient records.
+
+## 7. PATIENT DASHBOARD
+
+Design a premium, clean dashboard with a left sidebar.
+
+### Left sidebar
+
+- Home
+- Consultation History
+- Medical Reports
+- Doctor Prescriptions
+- Notifications
+- Profile
+- Logout
+
+### Top bar
+
+- Patient profile.
+- Patient ID.
+- Notification bell with unread count.
+- Language switcher.
+- Current date.
+- Profile menu.
+
+### Home screen
+
+Display personalized greetings based on the current local time.
+
+Examples:
+
+- Good Morning, Harsha!
+- Good Afternoon, Harsha!
+- Good Evening, Harsha!
+
+Display a prominent "Consult a Doctor" button.
+
+Also display dynamic sections for:
+
+- Upcoming consultations.
+- Pending consultation requests.
+- Recently received prescriptions.
+- Follow-up reminders.
+- Recent medical reports.
+- Notifications.
+
+All data must come from the database.
+
+Newly registered patients must see meaningful empty states instead of fake consultation records.
+
+## 8. CONSULT A DOCTOR WORKFLOW
+
+When the patient clicks "Consult a Doctor", open a dedicated multi-step consultation form.
+
+Display a visual progress indicator.
+
+### Step 1 — Patient Information
+
+Automatically populate available details:
+
+- Patient Name
+- Patient ID
+- Mobile Number
+- Email if available
+- Age if available
+- Address if available
+
+Do not repeatedly ask for information already stored.
+
+### Step 2 — Describe Symptoms
+
+Provide a large, accessible text area.
+
+Allow four input methods:
+
+- Telugu text.
+- English text.
+- Telugu voice.
+- English voice.
+
+Include:
+
+- Language selector.
+- Microphone button.
+- Start recording.
+- Pause and stop recording where supported.
+- Live transcription.
+- Recording indicator.
+- Editable transcript.
+- Clear and retry options.
+- Additional information field.
+- Duration of symptoms.
+- Optional severity selection.
+
+Support Telugu speech recognition using te-IN and English using en-IN.
+
+If microphone access is denied or unsupported, provide a clear explanation and allow text input.
+
+### Step 3 — Attach Medical Documents
+
+Allow optional attachments:
+
+- Previous blood reports.
+- ECG reports.
+- X-rays.
+- Scan reports.
+- Medical documents.
+- Previous prescriptions.
+- Newly uploaded reports.
+- Previously stored reports.
+
+Provide:
+
+- Drag-and-drop upload.
+- Browse files.
+- Document preview.
+- Upload progress.
+- Remove attachment.
+- Select from existing medical records.
+
+Support PDF, JPEG, PNG, and other explicitly supported medical document formats.
+
+Do not make attachments mandatory.
+
+### Step 4 — AI Symptom Analysis
+
+Integrate Gemini AI to process patient-provided symptoms in Telugu or English.
+
+The AI should perform:
+
+- Symptom extraction.
+- Language identification.
+- Relevant medical specialty recommendation.
+- Potential urgency flagging.
+- Clear symptom summary.
+- Identification of additional information needed.
+
+Return structured JSON containing:
+
+{
+  "language": "",
+  "symptoms": [],
+  "symptomSummary": "",
+  "recommendedSpecialties": [],
+  "priority": "",
+  "redFlagDetected": false,
+  "requiresClinicalReview": true,
+  "additionalQuestions": []
+}
+
+AI must assist with routing and documentation.
+
+AI must never independently diagnose a disease, prescribe medication, or replace a licensed doctor.
+
+If potential emergency symptoms are detected, immediately display a clear emergency assistance warning.
+
+Do not require patients with suspected emergencies to wait for online consultation approval.
+
+### Step 5 — Doctor Recommendation
+
+Retrieve actual registered and approved doctors from the database.
+
+Match doctors using:
+
+- Recommended medical specialty.
+- Doctor availability.
+- Available appointment slots.
+- Supported languages.
+- Patient preferences.
+
+Display multiple relevant doctor cards when available.
+
+Each doctor card must include:
+
+- Doctor name.
+- Profile photo or appropriate initials.
+- Specialization.
+- Qualifications.
+- Experience.
+- Languages.
+- Registration verification status.
+- Current availability.
+- Next available slots.
+- Select Doctor button.
+
+Never invent doctor profiles, qualifications, ratings, or availability.
+
+If no doctor is currently available, display upcoming available slots.
+
+If no matching doctor exists, display a useful empty state and allow the patient to view other available doctors.
+
+### Step 6 — Appointment Confirmation
+
+Allow patients to select:
+
+- Doctor.
+- Date.
+- Available time slot.
+
+Display a confirmation summary containing:
+
+- Patient details.
+- Selected doctor.
+- Symptoms.
+- Attached reports.
+- Appointment date.
+- Appointment time.
+
+Provide a "Submit Consultation Request" button.
+
+After submission:
+
+- Create the consultation record in the database.
+- Set the status to Pending.
+- Notify the selected doctor in real time.
+- Display the consultation on the patient dashboard.
+- Prevent double booking using atomic database transactions.
+
+## 9. CONSULTATION HISTORY
+
+Display all patient consultations in a searchable and filterable table or responsive card layout.
+
+Include:
+
+- Consultation ID.
+- Doctor name.
+- Specialization.
+- Consultation date.
+- Consultation time.
+- Symptoms.
+- Consultation status.
+- View Details button.
+
+Use status indicators:
+
+- Pending — Amber.
+- Accepted — Blue.
+- Completed — Green with checkmark.
+- Rejected — Red.
+- Cancelled — Grey.
+- Follow-up Required — Purple.
+
+When a consultation is completed, allow the patient to view the doctor-approved consultation summary, prescription, and suggestions.
+
+For first-time users, display an elegant empty state.
+
+## 10. MEDICAL REPORTS
+
+Create a digital medical document management section.
+
+Features:
+
+- Upload new reports.
+- Store reports securely.
+- View documents.
+- Download documents.
+- Search reports.
+- Filter by date.
+- Filter by report type.
+- Attach existing reports to new consultations.
+
+Report categories:
+
+- Blood Test
+- ECG
+- X-Ray
+- MRI
+- CT Scan
+- Laboratory Report
+- Previous Prescription
+- Other Documents
+
+Each report must contain:
+
+- Unique report ID.
+- Patient ID.
+- Document name.
+- Document category.
+- Upload date.
+- Secure storage reference.
+- Uploaded by.
+- Associated consultation ID when applicable.
+
+Only authorized individuals should access the report.
+
+## 11. DOCTOR PRESCRIPTIONS
+
+Create a dedicated prescription section.
+
+Display prescriptions in reverse chronological order.
+
+Each prescription should include:
+
+- Patient Name.
+- Patient ID.
+- Doctor Name.
+- Doctor Specialization.
+- Consultation Date.
+- Medicine Name.
+- Dosage.
+- Frequency.
+- Duration.
+- Instructions.
+- Doctor Suggestions.
+- Follow-up Date.
+- Download PDF button.
+
+Only the treating doctor can issue and approve prescriptions.
+
+Allow patients to upload previous prescriptions from outside hospitals.
+
+Clearly differentiate uploaded external prescriptions from prescriptions issued through Aarogya.
+
+## 12. ASHA WORKER / HEALTH WORKER PORTAL
+
+The purpose of this portal is to assist patients who do not have digital literacy or access to personal devices.
+
+### Health worker registration
+
+Fields:
+
+- Full Name.
+- Mobile Number.
+- OTP Verification.
+- ASHA Worker ID or Healthcare Worker ID.
+- Assigned Village.
+- District.
+- State.
+
+Provide appropriate professional verification and account approval states.
+
+### Health worker dashboard
+
+Left sidebar:
+
+- Home
+- Register New Patient
+- My Patients
+- Consultation Requests
+- Upcoming Consultations
+- Medical Reports
+- Prescriptions
+- Follow-up Reminders
+- Notifications
+- Profile
+- Logout
+
+### Dashboard summary
+
+Display actual dynamic counts:
+
+- Total registered patients.
+- Pending consultations.
+- Today's appointments.
+- Completed consultations.
+- Upcoming follow-ups.
+
+### Register a new patient
+
+Required fields:
+
+- Patient Name.
+- Age.
+- Address.
+
+Optional fields:
+
+- Gender.
+- Emergency contact.
+- Mobile number if available.
+
+A personal mobile number, email, and OTP must not be mandatory for an ASHA-assisted patient.
+
+After registration:
+
+- Automatically generate a unique human-readable Patient ID.
+- Generate a separate secure internal database identifier.
+- Store the patient record under the authorized ASHA worker.
+- Display registration success.
+- Show the generated Patient ID prominently.
+- Allow copying or printing the Patient ID.
+
+Example format:
+
+AR-10001
+
+Do not hardcode the ID.
+
+### My Patients section
+
+Display:
+
+- Patient ID.
+- Patient Name.
+- Age.
+- Address.
+- Registration Date.
+- Last Consultation.
+- Next Follow-up.
+- Open Patient Dashboard button.
+
+Provide search by Patient ID and Name.
+
+### Existing assisted patient access
+
+Inside an authenticated and authorized ASHA worker session, ask for:
+
+- Patient ID.
+- Patient Name.
+
+Verify that the record belongs to an authorized patient relationship.
+
+Do not treat Patient ID and Name alone as secure public authentication.
+
+After verification, open that particular patient's dashboard.
+
+Display a visible banner:
+
+"Assisting [Patient Name] — [Patient ID]"
+
+Provide a "Back to My Patients" button.
+
+### Assisted patient functionality
+
+The ASHA worker must be able to:
+
+- View patient details.
+- Enter Telugu or English symptoms.
+- Record voice-based symptoms.
+- Upload medical documents.
+- View authorized previous medical reports.
+- View prescriptions.
+- Request consultations.
+- Select doctors and slots.
+- Join video consultations with the patient.
+- Receive consultation updates.
+- Receive follow-up reminders.
+
+All actions must be linked to the correct patient ID and assisting healthcare worker ID.
+
+## 13. DOCTOR PORTAL
+
+### Doctor registration
+
+Required fields:
+
+- Full Name.
+- Mobile Number.
+- OTP Verification.
+- Email.
+- Medical Registration Number.
+- Medical Council.
+- Specialization.
+- Qualifications.
+- Years of Experience.
+- Hospital or Clinic Name.
+- Languages Supported.
+- Profile Photograph.
+- Professional Verification Documents.
+
+Implement professional verification status.
+
+Do not automatically classify a doctor as verified merely because they entered a registration number.
+
+### Doctor dashboard
+
+Left sidebar:
+
+- Home
+- Consultation Requests
+- Today's Appointments
+- Consultation History
+- Patient Medical Reports
+- Prescriptions
+- Availability Management
+- Follow-ups
+- Notifications
+- Profile
+- Logout
+
+### Home dashboard
+
+Dynamic summary cards:
+
+- Today's Consultations.
+- Pending Requests.
+- Priority Cases.
+- Completed Consultations.
+- Upcoming Follow-ups.
+
+Display a real-time consultation request queue.
+
+## 14. INTELLIGENT PRIORITY QUEUE
+
+When multiple patients submit consultation requests, organize them according to potential urgency.
+
+Priority levels:
+
+- Emergency Flag — Red.
+- High Priority — Orange.
+- Moderate Priority — Amber.
+- Routine — Green.
+- Unclassified — Clinical review required.
+
+Potential emergency requests should appear at the top for immediate doctor review.
+
+Within the same priority, use submission time and scheduled appointment information.
+
+AI-based priority must remain advisory and allow clinical override.
+
+Each request card should display:
+
+- Patient Name.
+- Patient ID.
+- Direct Patient or ASHA-Assisted badge.
+- Age when available.
+- Symptoms.
+- Symptom summary.
+- Priority indicator.
+- Attached reports.
+- Previous prescriptions shared for this consultation.
+- Requested time.
+- Accept button.
+- Reject button.
+- View Details button.
+
+Allow doctors to review patient documents before making a decision.
+
+## 15. ACCEPT AND REJECT WORKFLOW
+
+### When the doctor accepts
+
+Immediately:
+
+- Update consultation status to Accepted.
+- Confirm the selected appointment slot.
+- Notify the patient or assisting ASHA worker.
+- Display the approved appointment on both dashboards.
+- Generate a unique secure consultation room.
+- Display Join Consultation at the appropriate time.
+
+### When the doctor rejects
+
+Immediately:
+
+- Update status to Rejected.
+- Notify the correct patient or ASHA worker.
+- Display the rejection notification.
+- Provide a Rebook Consultation button.
+- Show newly available doctors and slots.
+- Preserve previously entered symptoms and selected documents where authorized.
+
+Allow the patient to choose another doctor without unnecessarily re-entering information.
+
+## 16. DOCTOR AVAILABILITY MANAGEMENT
+
+Doctors must manage their actual availability.
+
+Provide:
+
+- Calendar interface.
+- Available / Unavailable toggle.
+- Consultation duration.
+- Working days.
+- Working hours.
+- Break timings.
+- Add appointment slot.
+- Remove unbooked slot.
+- Block unavailable dates.
+- Upcoming appointments.
+
+Default consultation duration should be 15 minutes and configurable.
+
+Update availability across all relevant dashboards in real time.
+
+Prevent duplicate appointments and overlapping bookings.
+
+Use correct timezone handling with Asia/Kolkata as the default for Indian users.
+
+## 17. ONLINE VIDEO CONSULTATION
+
+Implement a genuinely functional video consultation room using WebRTC or a supported video conferencing SDK.
+
+Do not create a fake video-call interface.
+
+Features:
+
+- Secure appointment-specific meeting room.
+- Doctor video.
+- Patient video.
+- ASHA-assisted participation.
+- Microphone mute and unmute.
+- Camera enable and disable.
+- Connection status.
+- Consultation countdown timer.
+- Network quality indicator where supported.
+- Reconnection handling.
+- End Consultation button.
+- Audio-only fallback for low-bandwidth rural environments.
+
+Allow authorized participants to join only during the appropriate appointment window.
+
+Handle camera and microphone permission failures gracefully.
+
+## 18. AI-ASSISTED BACKGROUND CONSULTATION DOCUMENTATION
+
+During the video consultation, provide an optional consent-based transcription feature.
+
+Before transcription begins:
+
+- Explain what information will be processed.
+- Obtain explicit consent from relevant participants.
+- Provide an option to decline.
+- Display a visible transcription indicator.
+- Allow transcription to be stopped.
+
+Support Telugu and English conversation.
+
+Process the conversation through speech-to-text and Gemini AI.
+
+Generate a structured consultation draft containing:
+
+- Patient Name.
+- Patient ID.
+- Doctor Name.
+- Consultation ID.
+- Date and Time.
+- Patient-reported Symptoms.
+- Duration of Symptoms.
+- Relevant Medical History.
+- Doctor Observations.
+- Discussion Summary.
+- Doctor-stated Medical Suggestions.
+- Doctor-stated Medication Instructions.
+- Recommended Follow-up Date.
+- Information requiring confirmation.
+
+Never fabricate information that was not discussed.
+
+Never let AI independently issue prescriptions.
+
+After the consultation:
+
+1. Generate the AI-assisted draft.
+2. Display it to the doctor.
+3. Allow editing and correction.
+4. Require doctor confirmation.
+5. Save the approved report in consultation history.
+6. Associate it with the correct patient.
+7. Share the approved information with the patient or authorized ASHA worker.
+
+Avoid retaining raw consultation audio by default.
+
+## 19. DIGITAL PRESCRIPTION CREATION
+
+Create a professional prescription editor for doctors.
+
+Allow adding multiple medicine rows.
+
+Each row includes:
+
+- Medicine name.
+- Dosage.
+- Frequency.
+- Duration.
+- Timing.
+- Instructions.
+
+Additional fields:
+
+- Medical suggestions.
+- Lifestyle recommendations.
+- Recommended tests.
+- Follow-up required toggle.
+- Follow-up date or number of days.
+
+Buttons:
+
+- Add Medicine
+- Remove Medicine
+- Save Draft
+- Preview Prescription
+- Approve and Send
+- Download PDF
+
+Once approved:
+
+- Save the prescription in the doctor's records.
+- Save it in the correct patient's prescription section.
+- Notify the patient or assisting ASHA worker.
+- Include Patient ID and Patient Name for assisted notifications.
+- Generate a professional downloadable PDF.
+
+## 20. REAL-TIME NOTIFICATION SYSTEM
+
+Create a notification bell with unread count on every dashboard.
+
+Implement actual database-driven notifications.
+
+### Patient notifications
+
+- Consultation request submitted.
+- Doctor accepted the request.
+- Doctor rejected the request.
+- Appointment reminder.
+- Consultation room available.
+- Prescription received.
+- Medical report available.
+- Doctor suggestions received.
+- Follow-up reminder.
+
+### ASHA worker notifications
+
+Every patient-related notification must clearly include:
+
+- Patient Name.
+- Patient ID.
+- Doctor Name when applicable.
+- Notification type.
+- Date and time.
+- Relevant action button.
+
+### Doctor notifications
+
+- New consultation request.
+- Potential emergency case.
+- Upcoming appointment.
+- Patient joined consultation.
+- Follow-up appointment request.
+
+Notification features:
+
+- Real-time updates.
+- Mark as read.
+- Mark all as read.
+- Notification history.
+- Filter by notification type.
+- Action-based navigation.
+- Unread notification badge.
+
+Protect sensitive medical information from appearing unnecessarily in lock-screen notifications.
+
+## 21. AUTOMATIC FOLLOW-UP REMINDERS
+
+If a doctor recommends a follow-up after three days, automatically calculate the follow-up date.
+
+Example:
+
+- Consultation Date: December 22.
+- Follow-up after: 3 days.
+- Reminder Date: December 25.
+
+After the doctor confirms the follow-up:
+
+- Store the reminder in the database.
+- Schedule the notification through a backend scheduler.
+- Display it in upcoming follow-ups.
+- Automatically notify the correct patient or ASHA worker on the due date.
+- Display a Consult Again button.
+
+An example reminder:
+
+"Follow-up Reminder"
+
+Patient Name: Harsha
+Patient ID: AR-10001
+Your doctor has recommended a follow-up consultation today.
+
+[Consult Again]
+
+Do not automatically create a confirmed appointment without checking doctor availability and obtaining the required confirmation.
+
+Prevent duplicate reminders.
+
+Support reminders when the application is closed through configured notification services.
+
+## 22. DATABASE ARCHITECTURE
+
+Create a properly structured database with the following collections or equivalent relational tables:
+
+- users
+- patients
+- healthWorkers
+- doctors
+- doctorVerification
+- workerPatientAssignments
+- doctorAvailability
+- appointmentSlots
+- consultations
+- consultationRequests
+- symptomAssessments
+- consultationRooms
+- consultationSummaries
+- medicalReports
+- prescriptions
+- medications
+- notifications
+- followUpReminders
+- consentRecords
+- auditLogs
+
+Include:
+
+- Unique IDs.
+- Proper relationships.
+- Created timestamps.
+- Updated timestamps.
+- Role-based permissions.
+- Record ownership.
+- Consultation status.
+- Document references.
+- Server timestamps.
+- Required indexes.
+
+Use the same database across all three portals.
+
+When an action happens in one dashboard, the other relevant dashboard must update automatically.
+
+## 23. SECURITY AND PRIVACY
+
+Implement:
+
+- Role-based access control.
+- Protected routes.
+- Server-side authorization.
+- Firebase security rules.
+- Secure medical document storage.
+- Secure API key handling.
+- Input validation.
+- OTP expiration.
+- OTP resend cooldown.
+- Authentication rate limiting.
+- Session management.
+- Consent management.
+- Audit logs.
+- Private consultation rooms.
+- File type and size validation.
+- Prevention of unauthorized patient access.
+- Appropriate session revocation.
+
+Do not store sensitive medical records in public URLs.
+
+Do not use patient names as primary database identifiers.
+
+Do not expose another patient's records through URL manipulation.
+
+Do not claim regulatory compliance without independent verification.
+
+## 24. MULTILINGUAL AND ACCESSIBILITY SUPPORT
+
+Provide complete English and Telugu interface translations.
+
+Language selection must persist across pages.
+
+Translate:
+
+- Navigation.
+- Registration forms.
+- Login screens.
+- Dashboard labels.
+- Buttons.
+- Notifications.
+- Consultation forms.
+- Error messages.
+- Empty states.
+- Follow-up reminders.
+
+Support:
+
+- Large readable typography.
+- High contrast.
+- Accessible form labels.
+- Keyboard navigation.
+- Screen reader compatibility.
+- Large touch targets.
+- Low-bandwidth mode.
+- Mobile-first usability.
+- Simple language for rural users.
+
+## 25. REAL DATA REQUIREMENT
+
+This is a major project requirement.
+
+Minimize hardcoded demo data.
+
+Do not populate dashboards with fabricated:
+
+- Patients.
+- Doctors.
+- Appointment counts.
+- Medical records.
+- Prescriptions.
+- Notifications.
+- Doctor availability.
+- Consultation histories.
+- AI responses.
+- Testimonials.
+- Statistics.
+
+All records must be dynamically generated from real application interactions.
+
+If a database is empty, show an appropriate empty state.
+
+For hackathon testing, provide a separate optional, clearly labeled development mode with fictional records.
+
+Never silently switch to fake data when a real API fails.
+
+## 26. ERROR HANDLING AND APPLICATION RELIABILITY
+
+Implement:
+
+- Error boundaries.
+- Loading skeletons.
+- Empty states.
+- Retry buttons.
+- Form validation.
+- Network failure handling.
+- Offline status indicators.
+- Microphone permission handling.
+- Camera permission handling.
+- API timeout handling.
+- Firebase initialization failure handling.
+- Invalid route handling.
+- Upload failure handling.
+- User-friendly error notifications.
+
+THE APPLICATION MUST NEVER DISPLAY A COMPLETELY BLANK SCREEN.
+
+If authentication or database configuration is missing, show the registration form and a clear configuration warning.
+
+Ensure that all registration fields remain visible even when backend services are unavailable.
+
+## 27. REQUIRED END-TO-END TESTING
+
+Before considering the website complete, test all of the following workflows.
+
+### Test 1 — Patient
+
+Patient Registration → OTP Verification → Dashboard → Enter Symptoms → Select Doctor → Submit Request → Receive Acceptance → Join Consultation → Receive Prescription → Follow-up Reminder.
+
+### Test 2 — ASHA Worker
+
+Health Worker Registration → Register Patient Without Phone → Generate Patient ID → Retrieve Patient → Submit Consultation → Receive Notification → Join Consultation → View Prescription.
+
+### Test 3 — Doctor
+
+Doctor Registration → Verification Status → Dashboard → Add Availability → Receive Request → Review Symptoms and Reports → Accept Consultation → Video Consultation → Review AI Report → Issue Prescription → Schedule Follow-up.
+
+### Test 4 — Rejection
+
+Patient Request → Doctor Rejects → Patient Notification → Rebook → Select Alternative Doctor → Submit New Request.
+
+### Test 5 — Authentication
+
+- Every registration page renders correctly.
+- Every login page renders correctly.
+- All form fields are visible.
+- OTP screen opens correctly.
+- Incorrect OTP displays an error.
+- Successful login redirects correctly.
+- Browser refresh preserves valid sessions.
+- Logout clears authentication.
+- Unauthorized portal access is blocked.
+
+### Test 6 — Real-time synchronization
+
+Open the patient, doctor, and health worker portals in separate browser sessions and confirm that database updates appear in the correct dashboards.
+
+### Test 7 — Responsive design
+
+Test desktop, laptop, tablet, and mobile layouts.
+
+Fix all broken buttons, navigation issues, blank pages, invisible text, overlapping components, and console errors.
+
+## 28. FINAL DELIVERY REQUIREMENTS
+
+Generate the complete working application.
+
+Include:
+
+- All frontend source code.
+- All backend source code.
+- Reusable components.
+- Complete routing.
+- Fully functional registration and login pages.
+- Firebase configuration.
+- Database schema.
+- Firebase security rules.
+- AI integration.
+- Video consultation integration.
+- Notification system.
+- Follow-up scheduling.
+- PDF prescription generation.
+- Environment variable example file.
+- Installation instructions.
+- Deployment instructions.
+- Testing instructions.
+- README documentation.
+
+Prioritize a working application over unnecessary animations.
+
+Do not stop after generating the landing page.
+
+Do not provide only UI mockups.
+
+Do not leave buttons without functionality.
+
+Do not use placeholder comments such as "implement this later" for core features.
+
+Do not represent simulated functionality as a live integration.
+
+If an integration requires external credentials, implement its code and clearly identify the remaining configuration.
+
+Build the application incrementally within the same project, preserving completed features.
+
+Start by establishing the project structure, database, authentication, and visible registration pages. Then build all three interconnected dashboards, consultation workflows, AI integrations, video consultations, and notification systems.
+
+Finally, run the application, inspect the rendered pages, execute the end-to-end tests, and fix any errors before presenting the result.
+
+The final result should look like a professionally designed healthcare startup product suitable for a national-level hackathon demonstration, with the visual quality of the uploaded Framewell reference and the complete functionality specified above.
+
+BEGIN BUILDING THE ACTUAL WEBSITE NOW.

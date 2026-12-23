@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", "Noto Sans Telugu", ui-sans-serif, system-ui, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-ink: #101114;
+  --color-muted: #727780;
+  --color-brand: #2457D6;
+  --color-brand-soft: #EAF1FF;
+  --color-mint-soft: #E3F5EF;
+  --color-lavender-soft: #F1EBFF;
+  --color-surface: #F6F7F9;
+  --color-border-hairline: #E5E7EB;
+  --color-success: #15803D;
+  --color-warning: #D97706;
+  --color-emergency: #DC2626;
+}
+
+@layer base {
+  html {
+    font-family: "Manrope", "Noto Sans Telugu", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #101114;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #101114;
+    overflow-x: hidden;
+  }
+
+  :lang(te), .font-telugu {
+    font-family: "Noto Sans Telugu", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  input, select, textarea {
+    color: #101114;
+    background-color: #FFFFFF;
+  }
+
+  input::placeholder, textarea::placeholder {
+    color: #9AA0A6;
+  }
+
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #2457D6;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

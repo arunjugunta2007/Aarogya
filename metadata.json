@@ -1,0 +1,6 @@
+{
+  "name": "Aarogya",
+  "description": "Intelligent rural telemedicine platform connecting patients, ASHA health workers, and doctors in Telugu and English.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
